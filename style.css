@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;    
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box{
+    width: 500px;
+    height: 350px;
+    background-color: blue;
+    position: relative;
+    border-radius: 20px;
+}
+.item{
+    border-radius: 10px;
+    width: 80px;
+    height: 80px;
+    background-color:red;
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation-name: move;
+    animation-iteration-count: infinite;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+}
+ 
+@keyframes move{
+   0%{
+    transform: translate(0,0);
+    background-color: red;
+   }
+   25%{
+    transform: translate(420px,0);
+    background-color: green;
+   }
+   50%{
+    transform: translate(420px,270px);
+    background-color: yellow;
+   }
+   75%{
+    transform: translate(0,270px);
+    background-color: pink;
+   }
+   100%{
+    transform: translate(0,0);
+    background-color: orange;
+   }
+    
+   
+}
